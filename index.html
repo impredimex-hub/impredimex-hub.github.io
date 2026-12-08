@@ -85,7 +85,8 @@ html.con-sesion::after{
     {id:'epp',      nombre:'EPP',                   descripcion:'Verificación de equipo de protección y BPM',       url:'https://impredimex-hub.github.io/impredimex-epp/',            orden:2, activa:true, glifo:'casco'},
     {id:'procesos', nombre:'Ingeniería de Procesos',descripcion:'5S, checklists, evaluaciones y Gantt',             url:'https://impredimex-hub.github.io/proceso-pwa/',                        orden:3, activa:true, glifo:'gantt'},
     {id:'calidad',  nombre:'Control de Procesos',   descripcion:'Inspección de calidad y acciones correctivas',     url:'https://impredimex-hub.github.io/control-proceso-impredimex/',orden:4, activa:true, glifo:'lupa'},
-    {id:'manto',    nombre:'Mantenimiento',         descripcion:'Órdenes de trabajo y preventivo',                  url:'https://impredimex-hub.github.io/Mantenimiento-Impredimex/',  orden:5, activa:true, glifo:'engrane'}
+    {id:'manto',    nombre:'Mantenimiento',         descripcion:'Órdenes de trabajo y preventivo',                  url:'https://impredimex-hub.github.io/Mantenimiento-Impredimex/',  orden:5, activa:true, glifo:'engrane'},
+    {id:'produccion',nombre:'Producción',           descripcion:'Reporte de turno y por qué no se cumplió el indicador', url:'https://impredimex-hub.github.io/produccion-impredimex/', orden:6, activa:true, glifo:'barras'}
   ];
 </script>
 
@@ -185,6 +186,7 @@ const GLIFOS = {
   gantt:   '<svg viewBox="0 0 64 64"><rect x="6" y="12" width="34" height="11" rx="5.5"/><rect x="20" y="27" width="38" height="11" rx="5.5"/><rect x="12" y="42" width="28" height="11" rx="5.5"/></svg>',
   lupa:    '<svg viewBox="0 0 64 64"><path d="M38 40l14 14" stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="27" cy="27" r="23"/><circle cx="27" cy="27" r="16" fill="#003580"/><path d="M19 27.5l6 6 11-12" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>',
   engrane: '<svg viewBox="0 0 64 64"><path d="M32 3l4 8 9-3 2 9 9 2-3 9 8 4-8 4 3 9-9 2-2 9-9-3-4 8-4-8-9 3-2-9-9-2 3-9-8-4 8-4-3-9 9-2 2-9 9 3z"/><circle cx="32" cy="32" r="9" fill="#003580"/></svg>',
+  barras:  '<svg viewBox="0 0 64 64"><rect x="7" y="34" width="12" height="23" rx="3"/><rect x="26" y="21" width="12" height="36" rx="3"/><rect x="45" y="8" width="12" height="49" rx="3"/></svg>',
   caja:    '<svg viewBox="0 0 64 64"><path d="M32 5L57 17v30L32 59 7 47V17z"/><path d="M7 17l25 12 25-12M32 29v30" stroke="#003580" stroke-width="4" fill="none"/></svg>',
   tinta:   '<svg viewBox="0 0 64 64"><path d="M32 4C32 4 13 27 13 39a19 19 0 0 0 38 0C51 27 32 4 32 4z"/><path d="M32 47a8 8 0 0 1-8-8" stroke="#003580" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
   generico:'<svg viewBox="0 0 64 64"><rect x="8" y="8" width="20" height="20" rx="4"/><rect x="36" y="8" width="20" height="20" rx="4"/><rect x="8" y="36" width="20" height="20" rx="4"/><rect x="36" y="36" width="20" height="20" rx="4"/></svg>'
